@@ -1,0 +1,117 @@
+.venv
+.env
+
+# ==========================================
+# 1. Python & Package Managers (uv, pip, poetry)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments (uv, venv, conda)
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Testing, Linting & Type Checking
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# 2. Jupyter Notebooks & IDEs
+# ==========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+
+# Editors (VS Code, PyCharm, macOS)
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# 3. AI, ML & Data Science Artifacts
+# ==========================================
+# Model Weights & Checkpoints (Keep out of standard Git; use Git LFS or Hugging Face)
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+*.onnx
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.gguf
+*.tflite
+models/
+checkpoints/
+
+# Datasets & Local Storage
+data/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.arrow
+*.sqlite
+*.db
+*.db-journal
+
+# Vector Databases (Chroma, FAISS, Qdrant, LanceDB)
+chroma_db/
+*.faiss
+*.index
+lancedb/
+qdrant_storage/
+
+# Experiment Tracking & Logs (WandB, MLflow, TensorBoard)
+wandb/
+mlruns/
+mlartifacts/
+runs/
+lightning_logs/
+*.log
+logs/
+
+# ==========================================
+# 4. Environment Variables & API Keys
+# ==========================================
+.env
+.env.*
+!.env.example
+secrets.json
+*.pem
+*.key
