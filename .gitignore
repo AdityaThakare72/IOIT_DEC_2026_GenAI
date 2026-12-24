@@ -79,7 +79,7 @@ models/
 checkpoints/
 
 # Datasets & Local Storage
-data/
+
 datasets/
 *.csv
 *.tsv
